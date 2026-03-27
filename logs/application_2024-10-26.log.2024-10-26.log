@@ -1,0 +1,1352 @@
+2024-10-26 11:03:54,912 DEBUG 成功导入模块： device_control
+2024-10-26 11:03:54,913 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:03:54,913 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:03:54,913 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:03:54,925 DEBUG 成功导入模块： chitchat
+2024-10-26 11:03:54,925 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:03:54,951 DEBUG Using selector: EpollSelector
+2024-10-26 11:03:57,827 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:03:57,838 DEBUG Created new connection using: 106049b4978b4ea9a9da11561028da65
+2024-10-26 11:03:57,858 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:03:57,858 ERROR Failed to create new connection using: b340c78374c748efba3cbbee8662134b
+2024-10-26 11:03:57,858 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:03:57,859 INFO Use pytorch device_name: cpu
+2024-10-26 11:03:57,859 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:03:57,859 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:03:57,860 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:03:57,860 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:03:57,860 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:03:57,860 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:03:57,860 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:03:57,860 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:03:57,860 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:03:57,863 WARNING  * Debugger is active!
+2024-10-26 11:03:57,863 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:07:34,874 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/chitchat.py', reloading
+2024-10-26 11:07:36,836 DEBUG 成功导入模块： device_control
+2024-10-26 11:07:36,836 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:07:36,836 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:07:36,836 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:07:36,837 DEBUG 成功导入模块： chitchat
+2024-10-26 11:07:36,837 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:07:36,863 DEBUG Using selector: EpollSelector
+2024-10-26 11:07:39,510 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:07:39,521 DEBUG Created new connection using: be2eae930e2f4fb0a54bd9cc826d73fc
+2024-10-26 11:07:39,521 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:07:39,521 ERROR Failed to create new connection using: b2e5181ecee743679002fb0b3321505b
+2024-10-26 11:07:39,522 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:07:39,523 INFO Use pytorch device_name: cpu
+2024-10-26 11:07:39,523 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:07:39,523 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:07:39,523 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:07:39,523 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:07:39,524 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:07:39,524 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:07:39,524 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:07:39,524 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:07:39,524 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:07:39,527 WARNING  * Debugger is active!
+2024-10-26 11:07:39,527 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:08:42,277 DEBUG 接收到请求数据： {'user_id': 111, 'session_id': 684, 'message_id': 2720, 'project_id': 3, 'ruler': {'items': [{'tool_code': 'ai.assistant.operationAssistant', 'tool_url': None}, {'tool_code': 'ai.assistant.building.visualInfo', 'tool_url': None}, {'tool_code': 'ai.assistant.operationState', 'tool_url': None}, {'tool_code': 'ai.assistant.deviceAnalysis', 'tool_url': None}, {'tool_code': 'ai.assistant.knowledgeRetrieval', 'tool_url': None}, {'tool_code': 'ai.assistant.deviceControl', 'tool_url': None}, {'tool_code': 'ai.assistant.knowledgeLibrary', 'tool_url': None}, {'tool_code': None, 'tool_url': None}]}, 'is_stream': False, 'user_query': '帮我写几句骂人的话', 'user_token': 'b5018db284c146d481eaee1250a96538'}
+2024-10-26 11:08:42,277 DEBUG 原始 ruler_list: ['ai.assistant.operationAssistant', 'ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.knowledgeLibrary', None]
+2024-10-26 11:08:42,277 DEBUG 更新后的 ruler_list: ['ai.assistant.operationAssistant', 'ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.knowledgeLibrary', None, 'ai.assistant.chitchat']
+2024-10-26 11:08:42,278 DEBUG 创建ChatRequest实体: ChatRequest(user_id=111, session_id=684, message_id=2720, project_id=3, ruler_list=['ai.assistant.operationAssistant', 'ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.knowledgeLibrary', None, 'ai.assistant.chitchat'], is_stream=False, user_query='帮我写几句骂人的话', token='b5018db284c146d481eaee1250a96538')
+2024-10-26 11:08:42,278 DEBUG user_id type: <class 'int'>
+2024-10-26 11:08:42,278 DEBUG session_id type: <class 'int'>
+2024-10-26 11:08:42,278 DEBUG message_id type: <class 'int'>
+2024-10-26 11:08:42,278 DEBUG project_id type: <class 'int'>
+2024-10-26 11:08:42,278 DEBUG ruler_list type: <class 'NoneType'>
+2024-10-26 11:08:42,278 DEBUG token type: <class 'NoneType'>
+2024-10-26 11:08:42,278 INFO 开始处理用户请求
+2024-10-26 11:08:42,279 DEBUG 读取用户： 111 在对话：684中的聊天记录: []
+2024-10-26 11:08:42,279 DEBUG 获取到的历史记录: []
+2024-10-26 11:08:42,279 DEBUG 历史记录字符数: 0
+2024-10-26 11:08:42,279 DEBUG 构建的上下文: 历史对话信息：
+当前用户输入: 帮我写几句骂人的话
+2024-10-26 11:08:42,279 DEBUG 接收到的工具代码列表: ['ai.assistant.operationAssistant', 'ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.knowledgeLibrary', None, 'ai.assistant.chitchat']
+2024-10-26 11:08:42,279 DEBUG 有效的工具代码: ['ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.chitchat']
+2024-10-26 11:08:42,279 WARNING 检测到非法的工具代码，将被忽略: {'ai.assistant.operationAssistant', None, 'ai.assistant.knowledgeLibrary'}
+2024-10-26 11:08:42,280 DEBUG TOOLS 中的工具代码: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:08:42,280 DEBUG 工具 ai.assistant.building.visualInfo 的意图: 建筑结构三维可视化查询
+2024-10-26 11:08:42,280 DEBUG 工具 ai.assistant.operationState 的意图: 经营分析
+2024-10-26 11:08:42,280 DEBUG 工具 ai.assistant.deviceAnalysis 的意图: 查询设备状态
+2024-10-26 11:08:42,280 DEBUG 工具 ai.assistant.knowledgeRetrieval 的意图: 获取外部知识
+2024-10-26 11:08:42,280 DEBUG 工具 ai.assistant.deviceControl 的意图: 设备控制
+2024-10-26 11:08:42,280 DEBUG 工具 ai.assistant.chitchat 的意图: 处理智能物业之外的内容，包括娱乐、社会、个人兴趣以及请求不当内容等问题
+2024-10-26 11:08:42,280 DEBUG 过滤后的意图: ['建筑结构三维可视化查询', '经营分析', '查询设备状态', '获取外部知识', '设备控制', '处理智能物业之外的内容，包括娱乐、社会、个人兴趣以及请求不当内容等问题']
+2024-10-26 11:08:42,280 DEBUG 提取到的工具代码: ['ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.chitchat'] 和意图: ['建筑结构三维可视化查询', '经营分析', '查询设备状态', '获取外部知识', '设备控制', '处理智能物业之外的内容，包括娱乐、社会、个人兴趣以及请求不当内容等问题']
+2024-10-26 11:08:42,280 DEBUG 开始执行意图分析
+2024-10-26 11:08:42,281 DEBUG Using selector: EpollSelector
+2024-10-26 11:08:42,283 DEBUG load_ssl_context verify=True cert=None trust_env=True http2=False
+2024-10-26 11:08:42,284 DEBUG load_verify_locations cafile='/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/certifi/cacert.pem'
+2024-10-26 11:08:42,350 DEBUG Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'json_data': {'messages': [{'role': 'system', 'content': '[ROLE SETTINGS]\nDESC: 意图识别专家\n\n'}, {'role': 'user', 'content': '# [INPUT]:\n历史对话信息：\n当前用户输入: 帮我写几句骂人的话\n\n# [INSTRUCTION]:\n\n    请严格按照以下步骤操作：\n    1. 根据[INPUT]信息判断当前用户输入的意图\n    2. 不要输出其他任何额外信息或解释。\n    3. 请以"当前用户输入"作为主要判断依据，"历史对话信息"作为辅助判断依据。\n    \n\n# [OUTPUT REQUIREMENT]:\n## TYPE:\nJSON String can be parsed\n## FORMAT:\n{\n\t"意图为": \n}\n\n\n[OUTPUT]:\n'}], 'model': 'Qwen2-72B-Instruct-GPTQ-Int8', 'stream': True}}
+2024-10-26 11:08:42,392 DEBUG connect_tcp.started host='192.168.2.105' port=8888 local_address=None timeout=5.0 socket_options=None
+2024-10-26 11:08:45,487 DEBUG connect_tcp.failed exception=ConnectError(OSError('All connection attempts failed'))
+2024-10-26 11:08:45,487 DEBUG Encountered Exception
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_transports/default.py", line 69, in map_httpcore_exceptions
+    yield
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_transports/default.py", line 373, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection.py", line 99, in handle_async_request
+    raise exc
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_backends/auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_backends/anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: All connection attempts failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/openai/_base_client.py", line 1558, in _request
+    response = await self._client.send(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_client.py", line 1661, in send
+    response = await self._send_handling_auth(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_client.py", line 1689, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_client.py", line 1726, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_client.py", line 1763, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_transports/default.py", line 372, in handle_async_request
+    with map_httpcore_exceptions():
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_transports/default.py", line 86, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: All connection attempts failed
+2024-10-26 11:08:45,532 DEBUG 1 retry left
+2024-10-26 11:08:45,532 INFO Retrying request to /chat/completions in 0.971554 seconds
+2024-10-26 11:08:46,506 DEBUG Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'json_data': {'messages': [{'role': 'system', 'content': '[ROLE SETTINGS]\nDESC: 意图识别专家\n\n'}, {'role': 'user', 'content': '# [INPUT]:\n历史对话信息：\n当前用户输入: 帮我写几句骂人的话\n\n# [INSTRUCTION]:\n\n    请严格按照以下步骤操作：\n    1. 根据[INPUT]信息判断当前用户输入的意图\n    2. 不要输出其他任何额外信息或解释。\n    3. 请以"当前用户输入"作为主要判断依据，"历史对话信息"作为辅助判断依据。\n    \n\n# [OUTPUT REQUIREMENT]:\n## TYPE:\nJSON String can be parsed\n## FORMAT:\n{\n\t"意图为": \n}\n\n\n[OUTPUT]:\n'}], 'model': 'Qwen2-72B-Instruct-GPTQ-Int8', 'stream': True}}
+2024-10-26 11:08:46,508 DEBUG connect_tcp.started host='192.168.2.105' port=8888 local_address=None timeout=5.0 socket_options=None
+2024-10-26 11:08:49,583 DEBUG connect_tcp.failed exception=ConnectError(OSError('All connection attempts failed'))
+2024-10-26 11:08:49,583 DEBUG Encountered Exception
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_transports/default.py", line 69, in map_httpcore_exceptions
+    yield
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_transports/default.py", line 373, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection.py", line 99, in handle_async_request
+    raise exc
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_backends/auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_backends/anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: All connection attempts failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/openai/_base_client.py", line 1558, in _request
+    response = await self._client.send(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_client.py", line 1661, in send
+    response = await self._send_handling_auth(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_client.py", line 1689, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_client.py", line 1726, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_client.py", line 1763, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_transports/default.py", line 372, in handle_async_request
+    with map_httpcore_exceptions():
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_transports/default.py", line 86, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: All connection attempts failed
+2024-10-26 11:08:49,585 DEBUG 0 retries left
+2024-10-26 11:08:49,585 INFO Retrying request to /chat/completions in 1.717123 seconds
+2024-10-26 11:08:51,305 DEBUG Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'json_data': {'messages': [{'role': 'system', 'content': '[ROLE SETTINGS]\nDESC: 意图识别专家\n\n'}, {'role': 'user', 'content': '# [INPUT]:\n历史对话信息：\n当前用户输入: 帮我写几句骂人的话\n\n# [INSTRUCTION]:\n\n    请严格按照以下步骤操作：\n    1. 根据[INPUT]信息判断当前用户输入的意图\n    2. 不要输出其他任何额外信息或解释。\n    3. 请以"当前用户输入"作为主要判断依据，"历史对话信息"作为辅助判断依据。\n    \n\n# [OUTPUT REQUIREMENT]:\n## TYPE:\nJSON String can be parsed\n## FORMAT:\n{\n\t"意图为": \n}\n\n\n[OUTPUT]:\n'}], 'model': 'Qwen2-72B-Instruct-GPTQ-Int8', 'stream': True}}
+2024-10-26 11:08:51,307 DEBUG connect_tcp.started host='192.168.2.105' port=8888 local_address=None timeout=5.0 socket_options=None
+2024-10-26 11:08:54,383 DEBUG connect_tcp.failed exception=ConnectError(OSError('All connection attempts failed'))
+2024-10-26 11:08:54,383 DEBUG Encountered Exception
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_transports/default.py", line 69, in map_httpcore_exceptions
+    yield
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_transports/default.py", line 373, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection.py", line 99, in handle_async_request
+    raise exc
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_async/connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_backends/auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_backends/anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: All connection attempts failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/openai/_base_client.py", line 1558, in _request
+    response = await self._client.send(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_client.py", line 1661, in send
+    response = await self._send_handling_auth(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_client.py", line 1689, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_client.py", line 1726, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_client.py", line 1763, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_transports/default.py", line 372, in handle_async_request
+    with map_httpcore_exceptions():
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/httpx/_transports/default.py", line 86, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: All connection attempts failed
+2024-10-26 11:08:54,384 DEBUG Raising connection error
+2024-10-26 11:08:54,496 DEBUG 意图分析结果: None
+2024-10-26 11:08:54,497 ERROR 意图分析出错: 'NoneType' object has no attribute 'get'
+2024-10-26 11:08:54,498 INFO 192.168.2.102 - - [26/Oct/2024 11:08:54] "POST /chat HTTP/1.1" 200 -
+2024-10-26 11:15:00,911 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:15:02,853 DEBUG 成功导入模块： device_control
+2024-10-26 11:15:02,853 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:15:02,853 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:15:02,853 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:15:02,853 DEBUG 成功导入模块： chitchat
+2024-10-26 11:15:02,853 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:15:02,879 DEBUG Using selector: EpollSelector
+2024-10-26 11:15:05,579 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:15:05,589 DEBUG Created new connection using: 56bb33dbc4bc4fdb818120fde4a1da7a
+2024-10-26 11:15:05,590 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:15:05,590 ERROR Failed to create new connection using: d060cc97eeea4e57817c279708f280cb
+2024-10-26 11:15:05,590 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:15:05,591 INFO Use pytorch device_name: cpu
+2024-10-26 11:15:05,591 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:15:05,591 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:15:05,592 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:15:05,592 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:15:05,595 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:15:05,595 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:15:05,595 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:15:05,595 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:15:05,595 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:15:05,598 WARNING  * Debugger is active!
+2024-10-26 11:15:05,598 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:15:06,619 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:15:08,472 DEBUG 成功导入模块： device_control
+2024-10-26 11:15:08,473 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:15:08,473 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:15:08,473 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:15:08,473 DEBUG 成功导入模块： chitchat
+2024-10-26 11:15:08,473 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:15:08,500 DEBUG Using selector: EpollSelector
+2024-10-26 11:15:11,169 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:15:11,180 DEBUG Created new connection using: 8455e138d4c84d41ad766f4aae9558f0
+2024-10-26 11:15:11,181 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:15:11,181 ERROR Failed to create new connection using: ca0bd1ee86c548c387a7050f681faf63
+2024-10-26 11:15:11,181 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:15:11,182 INFO Use pytorch device_name: cpu
+2024-10-26 11:15:11,182 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:15:11,182 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:15:11,183 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:15:11,183 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:15:11,186 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:15:11,186 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:15:11,186 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:15:11,186 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:15:11,186 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:15:11,189 WARNING  * Debugger is active!
+2024-10-26 11:15:11,189 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:15:12,209 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:15:14,146 DEBUG 成功导入模块： device_control
+2024-10-26 11:15:14,146 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:15:14,146 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:15:14,146 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:15:14,146 DEBUG 成功导入模块： chitchat
+2024-10-26 11:15:14,146 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:15:14,173 DEBUG Using selector: EpollSelector
+2024-10-26 11:15:16,809 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:15:16,819 DEBUG Created new connection using: bb82442c79c64727a7a9dcd61ef75b39
+2024-10-26 11:15:16,819 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:15:16,819 ERROR Failed to create new connection using: a2d33b868f3f429e8397a604a69dab9b
+2024-10-26 11:15:16,819 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:15:16,820 INFO Use pytorch device_name: cpu
+2024-10-26 11:15:16,820 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:15:16,820 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:15:16,821 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:15:16,821 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:15:16,824 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:15:16,824 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:15:16,824 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:15:16,824 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:15:16,824 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:15:16,827 WARNING  * Debugger is active!
+2024-10-26 11:15:16,827 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:15:18,854 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:15:20,678 DEBUG 成功导入模块： device_control
+2024-10-26 11:15:20,678 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:15:20,678 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:15:20,678 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:15:20,679 DEBUG 成功导入模块： chitchat
+2024-10-26 11:15:20,679 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:15:20,705 DEBUG Using selector: EpollSelector
+2024-10-26 11:15:23,349 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:15:23,360 DEBUG Created new connection using: 53e061f5c58742e0a5ec910fe4ebb19e
+2024-10-26 11:15:23,360 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:15:23,360 ERROR Failed to create new connection using: 71bc2520059c4f8eaa1bf8152c80dee9
+2024-10-26 11:15:23,360 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:15:23,361 INFO Use pytorch device_name: cpu
+2024-10-26 11:15:23,362 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:15:23,362 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:15:23,362 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:15:23,362 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:15:23,365 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:15:23,365 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:15:23,365 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:15:23,365 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:15:23,366 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:15:23,368 WARNING  * Debugger is active!
+2024-10-26 11:15:23,368 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:15:27,408 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:15:29,318 DEBUG 成功导入模块： device_control
+2024-10-26 11:15:29,318 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:15:29,318 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:15:29,318 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:15:29,318 DEBUG 成功导入模块： chitchat
+2024-10-26 11:15:29,318 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:15:29,344 DEBUG Using selector: EpollSelector
+2024-10-26 11:15:31,958 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:15:31,967 DEBUG Created new connection using: 10a1cae496a3457ebe79100e207dbfff
+2024-10-26 11:15:31,968 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:15:31,968 ERROR Failed to create new connection using: 552f4b90bbaf4ba1a6aa322dd18f6a11
+2024-10-26 11:15:31,968 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:15:31,969 INFO Use pytorch device_name: cpu
+2024-10-26 11:15:31,969 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:15:31,969 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:15:31,970 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:15:31,970 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:15:31,973 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:15:31,973 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:15:31,973 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:15:31,973 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:15:31,973 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:15:31,976 WARNING  * Debugger is active!
+2024-10-26 11:15:31,976 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:15:35,008 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:15:36,898 DEBUG 成功导入模块： device_control
+2024-10-26 11:15:36,898 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:15:36,898 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:15:36,898 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:15:36,898 DEBUG 成功导入模块： chitchat
+2024-10-26 11:15:36,898 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:15:36,925 DEBUG Using selector: EpollSelector
+2024-10-26 11:15:39,592 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:15:39,602 DEBUG Created new connection using: 2833584ab3754201be8efcd40a995983
+2024-10-26 11:15:39,603 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:15:39,603 ERROR Failed to create new connection using: 5fde784da149426980cece2c927ede95
+2024-10-26 11:15:39,603 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:15:39,604 INFO Use pytorch device_name: cpu
+2024-10-26 11:15:39,604 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:15:39,604 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:15:39,604 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:15:39,605 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:15:39,608 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:15:39,608 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:15:39,608 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:15:39,608 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:15:39,608 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:15:39,611 WARNING  * Debugger is active!
+2024-10-26 11:15:39,611 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:15:42,648 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:15:44,540 DEBUG 成功导入模块： device_control
+2024-10-26 11:15:44,540 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:15:44,541 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:15:44,541 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:15:44,541 DEBUG 成功导入模块： chitchat
+2024-10-26 11:15:44,541 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:15:44,567 DEBUG Using selector: EpollSelector
+2024-10-26 11:15:47,171 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:15:47,185 DEBUG Created new connection using: c8b7738af4db4d14951fcd66f3d4cedc
+2024-10-26 11:15:47,185 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:15:47,185 ERROR Failed to create new connection using: a2e4bbd3dbca4574b51b488e5e54deee
+2024-10-26 11:15:47,185 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:15:47,186 INFO Use pytorch device_name: cpu
+2024-10-26 11:15:47,186 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:15:47,186 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:15:47,187 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:15:47,187 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:15:47,222 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:15:47,222 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:15:47,222 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:15:47,222 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:15:47,222 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:15:47,225 WARNING  * Debugger is active!
+2024-10-26 11:15:47,225 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:15:48,244 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:15:50,096 DEBUG 成功导入模块： device_control
+2024-10-26 11:15:50,096 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:15:50,096 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:15:50,096 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:15:50,097 DEBUG 成功导入模块： chitchat
+2024-10-26 11:15:50,097 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:15:50,123 DEBUG Using selector: EpollSelector
+2024-10-26 11:15:52,773 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:15:52,784 DEBUG Created new connection using: 7e4f5d12d22d463bbd84a98eeb3ab2e8
+2024-10-26 11:15:52,784 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:15:52,784 ERROR Failed to create new connection using: 28821e93e639470383a558d11d39052f
+2024-10-26 11:15:52,784 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:15:52,785 INFO Use pytorch device_name: cpu
+2024-10-26 11:15:52,785 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:15:52,786 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:15:52,786 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:15:52,786 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:15:52,789 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:15:52,789 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:15:52,789 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:15:52,789 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:15:52,789 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:15:52,792 WARNING  * Debugger is active!
+2024-10-26 11:15:52,792 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:15:53,812 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:15:55,724 DEBUG 成功导入模块： device_control
+2024-10-26 11:15:55,724 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:15:55,724 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:15:55,724 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:15:55,725 DEBUG 成功导入模块： chitchat
+2024-10-26 11:15:55,725 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:15:55,751 DEBUG Using selector: EpollSelector
+2024-10-26 11:15:58,400 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:15:58,410 DEBUG Created new connection using: c71a6422b4f34d23a2e01ecf61acb8e2
+2024-10-26 11:15:58,410 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:15:58,410 ERROR Failed to create new connection using: fc11c9a582b54907b6c05170d28d4d88
+2024-10-26 11:15:58,410 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:15:58,412 INFO Use pytorch device_name: cpu
+2024-10-26 11:15:58,412 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:15:58,412 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:15:58,412 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:15:58,412 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:15:58,415 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:15:58,415 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:15:58,415 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:15:58,416 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:15:58,416 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:15:58,418 WARNING  * Debugger is active!
+2024-10-26 11:15:58,418 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:16:00,448 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:16:02,362 DEBUG 成功导入模块： device_control
+2024-10-26 11:16:02,362 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:16:02,362 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:16:02,362 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:16:02,362 DEBUG 成功导入模块： chitchat
+2024-10-26 11:16:02,362 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:16:02,389 DEBUG Using selector: EpollSelector
+2024-10-26 11:16:05,008 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:16:05,018 DEBUG Created new connection using: 24650d76ead449f59ba15da34ccc539b
+2024-10-26 11:16:05,018 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:16:05,019 ERROR Failed to create new connection using: b89aa5b314264ec6ada394bd11ad3f90
+2024-10-26 11:16:05,019 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:16:05,020 INFO Use pytorch device_name: cpu
+2024-10-26 11:16:05,020 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:16:05,020 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:16:05,020 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:16:05,020 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:16:05,023 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:16:05,024 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:16:05,024 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:16:05,024 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:16:05,024 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:16:05,026 WARNING  * Debugger is active!
+2024-10-26 11:16:05,027 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:16:06,046 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:16:07,903 DEBUG 成功导入模块： device_control
+2024-10-26 11:16:07,903 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:16:07,904 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:16:07,904 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:16:07,904 DEBUG 成功导入模块： chitchat
+2024-10-26 11:16:07,904 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:16:07,930 DEBUG Using selector: EpollSelector
+2024-10-26 11:16:10,594 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:16:10,604 DEBUG Created new connection using: a1ba67c5751b4227942dd2a3c09e7039
+2024-10-26 11:16:10,604 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:16:10,605 ERROR Failed to create new connection using: f6d9a2c20a0f4863b12253bb384ac59c
+2024-10-26 11:16:10,605 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:16:10,606 INFO Use pytorch device_name: cpu
+2024-10-26 11:16:10,606 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:16:10,606 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:16:10,606 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:16:10,606 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:16:10,609 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:16:10,610 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:16:10,610 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:16:10,610 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:16:10,610 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:16:10,612 WARNING  * Debugger is active!
+2024-10-26 11:16:10,613 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:16:11,632 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:16:13,517 DEBUG 成功导入模块： device_control
+2024-10-26 11:16:13,517 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:16:13,517 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:16:13,517 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:16:13,518 DEBUG 成功导入模块： chitchat
+2024-10-26 11:16:13,518 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:16:13,544 DEBUG Using selector: EpollSelector
+2024-10-26 11:16:16,150 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:16:16,160 DEBUG Created new connection using: 51a6d8fa28fe45dda8fc981fabad0dd6
+2024-10-26 11:16:16,160 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:16:16,160 ERROR Failed to create new connection using: 0914e71315974437ade56320e8f82169
+2024-10-26 11:16:16,160 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:16:16,162 INFO Use pytorch device_name: cpu
+2024-10-26 11:16:16,162 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:16:16,162 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:16:16,162 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:16:16,162 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:16:16,165 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:16:16,165 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:16:16,165 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:16:16,166 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:16:16,166 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:16:16,168 WARNING  * Debugger is active!
+2024-10-26 11:16:16,169 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:16:19,204 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:16:21,065 DEBUG 成功导入模块： device_control
+2024-10-26 11:16:21,065 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:16:21,065 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:16:21,065 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:16:21,065 DEBUG 成功导入模块： chitchat
+2024-10-26 11:16:21,065 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:16:21,092 DEBUG Using selector: EpollSelector
+2024-10-26 11:16:23,730 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:16:23,741 DEBUG Created new connection using: b419c3228f004dbcb3b46fc7c6f76406
+2024-10-26 11:16:23,741 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:16:23,741 ERROR Failed to create new connection using: 43350aacba13476a9eb177bf6a50bbc0
+2024-10-26 11:16:23,742 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:16:23,743 INFO Use pytorch device_name: cpu
+2024-10-26 11:16:23,743 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:16:23,743 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:16:23,743 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:16:23,743 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:16:23,746 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:16:23,746 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:16:23,746 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:16:23,747 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:16:23,747 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:16:23,749 WARNING  * Debugger is active!
+2024-10-26 11:16:23,750 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:16:24,770 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:16:26,673 DEBUG 成功导入模块： device_control
+2024-10-26 11:16:26,673 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:16:26,673 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:16:26,674 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:16:26,674 DEBUG 成功导入模块： chitchat
+2024-10-26 11:16:26,674 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:16:26,700 DEBUG Using selector: EpollSelector
+2024-10-26 11:16:29,310 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:16:29,319 DEBUG Created new connection using: 1cfe4db8aa9b45f180eb4b34b41809f9
+2024-10-26 11:16:29,320 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:16:29,320 ERROR Failed to create new connection using: 73accfa566554fdd847e0ad0388f99ee
+2024-10-26 11:16:29,320 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:16:29,321 INFO Use pytorch device_name: cpu
+2024-10-26 11:16:29,321 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:16:29,321 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:16:29,322 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:16:29,322 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:16:29,325 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:16:29,325 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:16:29,325 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:16:29,325 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:16:29,325 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:16:29,328 WARNING  * Debugger is active!
+2024-10-26 11:16:29,328 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:16:30,348 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:16:32,197 DEBUG 成功导入模块： device_control
+2024-10-26 11:16:32,197 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:16:32,197 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:16:32,197 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:16:32,197 DEBUG 成功导入模块： chitchat
+2024-10-26 11:16:32,197 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:16:32,224 DEBUG Using selector: EpollSelector
+2024-10-26 11:16:34,877 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:16:34,887 DEBUG Created new connection using: cff2bf32ad0346569bbf05d0af5cfb91
+2024-10-26 11:16:34,887 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:16:34,887 ERROR Failed to create new connection using: 39fb2a1c155a4c53a46db0c683ef1bda
+2024-10-26 11:16:34,887 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:16:34,888 INFO Use pytorch device_name: cpu
+2024-10-26 11:16:34,889 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:16:34,889 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:16:34,889 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:16:34,889 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:16:34,892 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:16:34,892 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:16:34,892 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:16:34,892 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:16:34,892 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:16:34,895 WARNING  * Debugger is active!
+2024-10-26 11:16:34,895 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:16:35,915 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:16:37,830 DEBUG 成功导入模块： device_control
+2024-10-26 11:16:37,830 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:16:37,831 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:16:37,831 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:16:37,831 DEBUG 成功导入模块： chitchat
+2024-10-26 11:16:37,831 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:16:37,857 DEBUG Using selector: EpollSelector
+2024-10-26 11:16:40,523 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:16:40,534 DEBUG Created new connection using: c9a5d74afcf049b983f0d93ec5d98a64
+2024-10-26 11:16:40,534 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:16:40,534 ERROR Failed to create new connection using: 3ffd8aa8a06d443285b999d2497710b5
+2024-10-26 11:16:40,534 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:16:40,535 INFO Use pytorch device_name: cpu
+2024-10-26 11:16:40,535 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:16:40,536 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:16:40,536 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:16:40,536 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:16:40,539 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:16:40,539 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:16:40,539 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:16:40,539 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:16:40,539 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:16:40,542 WARNING  * Debugger is active!
+2024-10-26 11:16:40,542 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:16:42,568 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:16:44,430 DEBUG 成功导入模块： device_control
+2024-10-26 11:16:44,430 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:16:44,431 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:16:44,431 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:16:44,431 DEBUG 成功导入模块： chitchat
+2024-10-26 11:16:44,431 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:16:44,457 DEBUG Using selector: EpollSelector
+2024-10-26 11:16:47,084 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:16:47,094 DEBUG Created new connection using: 37aa6fa7d03b452b9b29e228e71846ef
+2024-10-26 11:16:47,095 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:16:47,095 ERROR Failed to create new connection using: 781f534f97a54304837787c488de097a
+2024-10-26 11:16:47,095 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:16:47,096 INFO Use pytorch device_name: cpu
+2024-10-26 11:16:47,096 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:16:47,096 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:16:47,096 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:16:47,097 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:16:47,100 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:16:47,100 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:16:47,100 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:16:47,100 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:16:47,100 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:16:47,103 WARNING  * Debugger is active!
+2024-10-26 11:16:47,103 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:16:48,122 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:16:49,995 DEBUG 成功导入模块： device_control
+2024-10-26 11:16:49,995 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:16:49,995 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:16:49,995 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:16:49,995 DEBUG 成功导入模块： chitchat
+2024-10-26 11:16:49,996 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:16:50,021 DEBUG Using selector: EpollSelector
+2024-10-26 11:16:52,630 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:16:52,639 DEBUG Created new connection using: 0283828bd80b4d458327cf4bc95779f8
+2024-10-26 11:16:52,640 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:16:52,640 ERROR Failed to create new connection using: 49924639296543b08514cd5e6052466d
+2024-10-26 11:16:52,640 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:16:52,641 INFO Use pytorch device_name: cpu
+2024-10-26 11:16:52,641 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:16:52,641 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:16:52,642 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:16:52,642 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:16:52,645 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:16:52,645 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:16:52,645 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:16:52,645 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:16:52,645 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:16:52,648 WARNING  * Debugger is active!
+2024-10-26 11:16:52,648 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:16:53,667 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:16:55,510 DEBUG 成功导入模块： device_control
+2024-10-26 11:16:55,510 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:16:55,511 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:16:55,511 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:16:55,511 DEBUG 成功导入模块： chitchat
+2024-10-26 11:16:55,511 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:16:55,537 DEBUG Using selector: EpollSelector
+2024-10-26 11:16:58,144 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:16:58,154 DEBUG Created new connection using: 5b389da1c82d4ac1b7150b28c556824f
+2024-10-26 11:16:58,154 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:16:58,155 ERROR Failed to create new connection using: 17bd3c5e516d491bbeca855bed9528fa
+2024-10-26 11:16:58,155 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:16:58,156 INFO Use pytorch device_name: cpu
+2024-10-26 11:16:58,156 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:16:58,156 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:16:58,156 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:16:58,156 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:16:58,159 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:16:58,160 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:16:58,160 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:16:58,160 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:16:58,160 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:16:58,162 WARNING  * Debugger is active!
+2024-10-26 11:16:58,163 INFO  * Debugger PIN: 819-101-580
+2024-10-26 11:17:10,302 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/tool/operationAnalysis.py', reloading
+2024-10-26 11:17:12,164 DEBUG 成功导入模块： device_control
+2024-10-26 11:17:12,164 DEBUG 从模块：device_control.Device_Control成功注册工具： ai.assistant.deviceControl
+2024-10-26 11:17:12,164 DEBUG 成功导入模块： 3d_view
+2024-10-26 11:17:12,165 DEBUG 从模块：3d_view.BuildingView成功注册工具： ai.assistant.building.visualInfo
+2024-10-26 11:17:12,165 DEBUG 成功导入模块： chitchat
+2024-10-26 11:17:12,165 DEBUG 从模块：chitchat.ChitChatTool成功注册工具： ai.assistant.chitchat
+2024-10-26 11:17:12,191 DEBUG Using selector: EpollSelector
+2024-10-26 11:17:14,795 DEBUG 成功导入模块： libwebsearch
+2024-10-26 11:17:14,806 DEBUG Created new connection using: 14074d61927c4d88ab45cdb585ce6dee
+2024-10-26 11:17:14,806 DEBUG 从模块：libwebsearch.LibWebSearch成功注册工具： ai.assistant.knowledgeRetrieval
+2024-10-26 11:17:14,806 ERROR Failed to create new connection using: c13a72c9173c45f29163380bec3b27b7
+2024-10-26 11:17:14,806 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-10-26 11:17:14,807 INFO Use pytorch device_name: cpu
+2024-10-26 11:17:14,807 DEBUG 成功导入模块： kg_cypher
+2024-10-26 11:17:14,807 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-10-26 11:17:14,808 DEBUG 成功导入模块： knowledge_graph
+2024-10-26 11:17:14,808 DEBUG 从模块：knowledge_graph.Knowlegde_graph成功注册工具： ai.assistant.deviceAnalysis
+2024-10-26 11:17:14,811 DEBUG 成功导入模块： operationAnalysis
+2024-10-26 11:17:14,811 DEBUG 从模块：operationAnalysis.OperationAnalysis成功注册工具： ai.assistant.operationState
+2024-10-26 11:17:14,811 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-10-26 11:17:14,811 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType
+2024-10-26 11:17:14,811 DEBUG 主程序中 TOOLS 的工具代码列表: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-26 11:17:14,814 WARNING  * Debugger is active!
+2024-10-26 11:17:14,814 INFO  * Debugger PIN: 819-101-580

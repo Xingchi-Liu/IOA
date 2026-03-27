@@ -1,0 +1,34 @@
+2024-11-05 21:50:56,083 DEBUG Created new connection using: b94cf96101724fc28872b53b13581b1f
+2024-11-05 21:50:56,084 ERROR Failed to create new connection using: 286af04259974d2e9c3aff7b2411e97d
+2024-11-05 21:50:56,084 ERROR 注册工具出错： libwebsearch.MilvusClient: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 58, in __init__
+    self._using = self._create_connection(
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 651, in _create_connection
+    raise ex from ex
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/milvus_client/milvus_client.py", line 648, in _create_connection
+    connections.connect(using, user, password, db_name, token, uri=uri, **kwargs)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 428, in connect
+    addr, parsed_uri = self.__get_full_address(*config)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 260, in __get_full_address
+    address, parsed = self.__parse_address_from_uri(uri)
+  File "/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/pymilvus/orm/connections.py", line 177, in __parse_address_from_uri
+    raise ConnectionConfigException(message=f"{illegal_uri_msg.format(uri)}") from None
+pymilvus.exceptions.ConnectionConfigException: <ConnectionConfigException: (code=1, message=Illegal uri: [None], expected form 'http[s]://[user:password@]example.com[:12345]')>
+2024-11-05 21:50:56,085 ERROR 注册工具出错： kg_cypher.GraphDatabase: GraphDatabase() takes no arguments
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: GraphDatabase() takes no arguments
+2024-11-05 21:50:56,086 ERROR 注册工具出错： operationAnalysis.datetime: 'NoneType' object cannot be interpreted as an integer
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: 'NoneType' object cannot be interpreted as an integer
+2024-11-05 21:50:56,086 ERROR 注册工具出错： operationAnalysis.timedelta: unsupported type for timedelta days component: NoneType
+Traceback (most recent call last):
+  File "/home/shanghaiyuan/IOAAgent/tool/loader.py", line 26, in load_tools
+    tool_instance = tool_class(None)
+TypeError: unsupported type for timedelta days component: NoneType

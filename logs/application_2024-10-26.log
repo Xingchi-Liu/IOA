@@ -1,0 +1,258 @@
+2024-10-29 14:05:53,068 DEBUG 接收到请求数据： {'user_id': 1, 'session_id': 688, 'message_id': 2730, 'project_id': 3, 'ruler': {'items': [{'tool_code': 'ai.assistant.operationAssistant', 'tool_url': None}, {'tool_code': 'ai.assistant.building.visualInfo', 'tool_url': None}, {'tool_code': 'ai.assistant.operationState', 'tool_url': None}, {'tool_code': 'ai.assistant.deviceAnalysis', 'tool_url': None}, {'tool_code': 'ai.assistant.knowledgeRetrieval', 'tool_url': None}, {'tool_code': 'ai.assistant.deviceControl', 'tool_url': None}, {'tool_code': 'ai.assistant.knowledgeLibrary', 'tool_url': None}, {'tool_code': None, 'tool_url': None}]}, 'is_stream': False, 'user_query': '给我今天的经营情况分析', 'user_token': 'e02ce9b3235b4ec38c5624a5e905f561'}
+2024-10-29 14:05:53,069 DEBUG 原始 ruler_list: ['ai.assistant.operationAssistant', 'ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.knowledgeLibrary', None]
+2024-10-29 14:05:53,069 DEBUG 更新后的 ruler_list: ['ai.assistant.operationAssistant', 'ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.knowledgeLibrary', None, 'ai.assistant.chitchat']
+2024-10-29 14:05:53,069 DEBUG 创建ChatRequest实体: ChatRequest(user_id=1, session_id=688, message_id=2730, project_id=3, ruler_list=['ai.assistant.operationAssistant', 'ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.knowledgeLibrary', None, 'ai.assistant.chitchat'], is_stream=False, user_query='给我今天的经营情况分析', token='e02ce9b3235b4ec38c5624a5e905f561')
+2024-10-29 14:05:53,069 DEBUG user_id type: <class 'int'>
+2024-10-29 14:05:53,069 DEBUG session_id type: <class 'int'>
+2024-10-29 14:05:53,069 DEBUG message_id type: <class 'int'>
+2024-10-29 14:05:53,069 DEBUG project_id type: <class 'int'>
+2024-10-29 14:05:53,069 DEBUG ruler_list type: <class 'NoneType'>
+2024-10-29 14:05:53,069 DEBUG token type: <class 'NoneType'>
+2024-10-29 14:05:53,069 INFO 开始处理用户请求
+2024-10-29 14:05:53,070 DEBUG 读取用户： 1 在对话：688中的聊天记录: []
+2024-10-29 14:05:53,070 DEBUG 获取到的历史记录: []
+2024-10-29 14:05:53,070 DEBUG 历史记录字符数: 0
+2024-10-29 14:05:53,070 DEBUG 构建的上下文: 历史对话信息：
+当前用户输入: 给我今天的经营情况分析
+2024-10-29 14:05:53,071 DEBUG 接收到的工具代码列表: ['ai.assistant.operationAssistant', 'ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.knowledgeLibrary', None, 'ai.assistant.chitchat']
+2024-10-29 14:05:53,071 DEBUG 有效的工具代码: ['ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.chitchat']
+2024-10-29 14:05:53,071 WARNING 检测到非法的工具代码，将被忽略: {'ai.assistant.knowledgeLibrary', 'ai.assistant.operationAssistant', None}
+2024-10-29 14:05:53,071 DEBUG TOOLS 中的工具代码: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-29 14:05:53,071 DEBUG 工具 ai.assistant.building.visualInfo 的意图: 建筑结构三维可视化查询
+2024-10-29 14:05:53,071 DEBUG 工具 ai.assistant.operationState 的意图: 经营分析，包括以下指标：[退租客户数(个), 签约客户数(个), 合同新签数(个), 空置房源数(个), 设备维修数(个), 出租率(%), 逾期合同(个), 总耗水量(L), 待租面积(m²), 收益（收入）(元), 合同到期数(个), 总耗电量(kW·h), 房源出租均价(元), 在租面积(m²), 招商房源数(个), 逾期租客欠款(元), 安防事件数(个), 租金收缴率(%), 设备告警数(个)]
+2024-10-29 14:05:53,071 DEBUG 工具 ai.assistant.deviceAnalysis 的意图: 查询设备状态
+2024-10-29 14:05:53,071 DEBUG 工具 ai.assistant.knowledgeRetrieval 的意图: 获取外部知识
+2024-10-29 14:05:53,071 DEBUG 工具 ai.assistant.deviceControl 的意图: 设备控制
+2024-10-29 14:05:53,071 DEBUG 工具 ai.assistant.chitchat 的意图: 处理智能物业之外的内容，包括娱乐、社会、个人兴趣以及请求不当内容等问题
+2024-10-29 14:05:53,071 DEBUG 过滤后的意图: ['建筑结构三维可视化查询', '经营分析，包括以下指标：[退租客户数(个), 签约客户数(个), 合同新签数(个), 空置房源数(个), 设备维修数(个), 出租率(%), 逾期合同(个), 总耗水量(L), 待租面积(m²), 收益（收入）(元), 合同到期数(个), 总耗电量(kW·h), 房源出租均价(元), 在租面积(m²), 招商房源数(个), 逾期租客欠款(元), 安防事件数(个), 租金收缴率(%), 设备告警数(个)]', '查询设备状态', '获取外部知识', '设备控制', '处理智能物业之外的内容，包括娱乐、社会、个人兴趣以及请求不当内容等问题']
+2024-10-29 14:05:53,071 DEBUG 提取到的工具代码: ['ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.chitchat'] 和意图: ['建筑结构三维可视化查询', '经营分析，包括以下指标：[退租客户数(个), 签约客户数(个), 合同新签数(个), 空置房源数(个), 设备维修数(个), 出租率(%), 逾期合同(个), 总耗水量(L), 待租面积(m²), 收益（收入）(元), 合同到期数(个), 总耗电量(kW·h), 房源出租均价(元), 在租面积(m²), 招商房源数(个), 逾期租客欠款(元), 安防事件数(个), 租金收缴率(%), 设备告警数(个)]', '查询设备状态', '获取外部知识', '设备控制', '处理智能物业之外的内容，包括娱乐、社会、个人兴趣以及请求不当内容等问题']
+2024-10-29 14:05:53,071 DEBUG 开始执行意图分析
+2024-10-29 14:05:53,072 DEBUG Using selector: EpollSelector
+2024-10-29 14:05:53,074 DEBUG load_ssl_context verify=True cert=None trust_env=True http2=False
+2024-10-29 14:05:53,075 DEBUG load_verify_locations cafile='/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/certifi/cacert.pem'
+2024-10-29 14:05:53,108 DEBUG Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'json_data': {'messages': [{'role': 'system', 'content': '[ROLE SETTINGS]\nDESC: 意图识别专家\n\n'}, {'role': 'user', 'content': '# [INPUT]:\n历史对话信息：\n当前用户输入: 给我今天的经营情况分析\n\n# [INSTRUCTION]:\n\n    请严格按照以下步骤操作：\n    1. 根据[INPUT]信息判断当前用户输入的意图\n    2. 不要输出其他任何额外信息或解释。\n    3. 请以"当前用户输入"作为主要判断依据，"历史对话信息"作为辅助判断依据。\n    \n\n# [OUTPUT REQUIREMENT]:\n## TYPE:\nJSON String can be parsed\n## FORMAT:\n{\n\t"意图为": \n}\n\n\n[OUTPUT]:\n'}], 'model': 'Qwen2-72B-Instruct-GPTQ-Int8', 'stream': True}}
+2024-10-29 14:05:53,109 DEBUG connect_tcp.started host='192.168.2.105' port=8888 local_address=None timeout=5.0 socket_options=None
+2024-10-29 14:05:53,110 DEBUG connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7e9f3c13e8c0>
+2024-10-29 14:05:53,110 DEBUG send_request_headers.started request=<Request [b'POST']>
+2024-10-29 14:05:53,110 DEBUG send_request_headers.complete
+2024-10-29 14:05:53,111 DEBUG send_request_body.started request=<Request [b'POST']>
+2024-10-29 14:05:53,111 DEBUG send_request_body.complete
+2024-10-29 14:05:53,111 DEBUG receive_response_headers.started request=<Request [b'POST']>
+2024-10-29 14:05:53,173 DEBUG receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Tue, 29 Oct 2024 06:05:52 GMT'), (b'server', b'uvicorn'), (b'content-type', b'text/event-stream; charset=utf-8'), (b'connection', b'close'), (b'transfer-encoding', b'chunked')])
+2024-10-29 14:05:53,173 INFO HTTP Request: POST http://192.168.2.105:8888/v1/chat/completions "HTTP/1.1 200 OK"
+2024-10-29 14:05:53,173 DEBUG HTTP Request: POST http://192.168.2.105:8888/v1/chat/completions "200 OK"
+2024-10-29 14:05:53,173 DEBUG receive_response_body.started request=<Request [b'POST']>
+2024-10-29 14:05:54,609 DEBUG receive_response_body.complete
+2024-10-29 14:05:54,609 DEBUG response_closed.started
+2024-10-29 14:05:54,610 DEBUG response_closed.complete
+2024-10-29 14:05:54,613 DEBUG 意图分析结果: {'意图为': '请求经营情况分析'}
+2024-10-29 14:05:54,613 DEBUG 意图分析结果: 请求经营情况分析
+2024-10-29 14:05:54,613 DEBUG 生成的指令: 
+        请检查[INPUT]中的意图是否接近以下选项列表中的一项：['建筑结构三维可视化查询', '经营分析，包括以下指标：[退租客户数(个), 签约客户数(个), 合同新签数(个), 空置房源数(个), 设备维修数(个), 出租率(%), 逾期合同(个), 总耗水量(L), 待租面积(m²), 收益（收入）(元), 合同到期数(个), 总耗电量(kW·h), 房源出租均价(元), 在租面积(m²), 招商房源数(个), 逾期租客欠款(元), 安防事件数(个), 租金收缴率(%), 设备告警数(个)]', '查询设备状态', '获取外部知识', '设备控制', '处理智能物业之外的内容，包括娱乐、社会、个人兴趣以及请求不当内容等问题']。
+            - 如果存在相符合的意图，请严格按照选项列表中的意图名称返回匹配的指标。
+            - 如果[INPUT]为空或不存在能匹配的指标，请返回 "No"。
+
+            输出要求：
+            1. 存在匹配的意图时：
+            - 返回intentions列表中所匹配的意图，例如：
+                "意图1"
+            2. 存在不匹配的意图时：
+            - 返回字符串 `"No"`。
+            
+2024-10-29 14:05:54,614 DEBUG 开始执行意图矫正
+2024-10-29 14:05:54,615 DEBUG Using selector: EpollSelector
+2024-10-29 14:05:54,616 DEBUG load_ssl_context verify=True cert=None trust_env=True http2=False
+2024-10-29 14:05:54,617 DEBUG load_verify_locations cafile='/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/certifi/cacert.pem'
+2024-10-29 14:05:54,648 DEBUG Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'json_data': {'messages': [{'role': 'system', 'content': '[ROLE SETTINGS]\nDESC: 意图判别专家\n\n'}, {'role': 'user', 'content': '# [INPUT]:\n请求经营情况分析\n\n# [INSTRUCTION]:\n\n        请检查[INPUT]中的意图是否接近以下选项列表中的一项：[\'建筑结构三维可视化查询\', \'经营分析，包括以下指标：[退租客户数(个), 签约客户数(个), 合同新签数(个), 空置房源数(个), 设备维修数(个), 出租率(%), 逾期合同(个), 总耗水量(L), 待租面积(m²), 收益（收入）(元), 合同到期数(个), 总耗电量(kW·h), 房源出租均价(元), 在租面积(m²), 招商房源数(个), 逾期租客欠款(元), 安防事件数(个), 租金收缴率(%), 设备告警数(个)]\', \'查询设备状态\', \'获取外部知识\', \'设备控制\', \'处理智能物业之外的内容，包括娱乐、社会、个人兴趣以及请求不当内容等问题\']。\n            - 如果存在相符合的意图，请严格按照选项列表中的意图名称返回匹配的指标。\n            - 如果[INPUT]为空或不存在能匹配的指标，请返回 "No"。\n\n            输出要求：\n            1. 存在匹配的意图时：\n            - 返回intentions列表中所匹配的意图，例如：\n                "意图1"\n            2. 存在不匹配的意图时：\n            - 返回字符串 `"No"`。\n            \n\n# [OUTPUT REQUIREMENT]:\n## TYPE:\nJSON String can be parsed\n## FORMAT:\n{\n\t"分析结果": \n}\n\n\n[OUTPUT]:\n'}], 'model': 'Qwen2-72B-Instruct-GPTQ-Int8', 'stream': True}}
+2024-10-29 14:05:54,649 DEBUG connect_tcp.started host='192.168.2.105' port=8888 local_address=None timeout=5.0 socket_options=None
+2024-10-29 14:05:54,650 DEBUG connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7e9f3c13ed70>
+2024-10-29 14:05:54,650 DEBUG send_request_headers.started request=<Request [b'POST']>
+2024-10-29 14:05:54,650 DEBUG send_request_headers.complete
+2024-10-29 14:05:54,650 DEBUG send_request_body.started request=<Request [b'POST']>
+2024-10-29 14:05:54,650 DEBUG send_request_body.complete
+2024-10-29 14:05:54,651 DEBUG receive_response_headers.started request=<Request [b'POST']>
+2024-10-29 14:05:54,726 DEBUG receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Tue, 29 Oct 2024 06:05:54 GMT'), (b'server', b'uvicorn'), (b'content-type', b'text/event-stream; charset=utf-8'), (b'connection', b'close'), (b'transfer-encoding', b'chunked')])
+2024-10-29 14:05:54,726 INFO HTTP Request: POST http://192.168.2.105:8888/v1/chat/completions "HTTP/1.1 200 OK"
+2024-10-29 14:05:54,727 DEBUG HTTP Request: POST http://192.168.2.105:8888/v1/chat/completions "200 OK"
+2024-10-29 14:05:54,727 DEBUG receive_response_body.started request=<Request [b'POST']>
+2024-10-29 14:06:09,427 DEBUG receive_response_body.complete
+2024-10-29 14:06:09,427 DEBUG response_closed.started
+2024-10-29 14:06:09,428 DEBUG response_closed.complete
+2024-10-29 14:06:09,440 DEBUG 意图分析结果: {'分析结果': '经营分析，包括以下指标：[退租客户数(个), 签约客户数(个), 合同新签数(个), 空置房源数(个), 设备维修数(个), 出租率(%), 逾期合同(个), 总耗水量(L), 待租面积(m²), 收益（收入）(元), 合同到期数(个), 总耗电量(kW·h), 房源出租均价(元), 在租面积(m²), 招商房源数(个), 逾期租客欠款(元), 安防事件数(个), 租金收缴率(%), 设备告警数(个)]'}
+2024-10-29 14:06:09,441 DEBUG 意图识别结果: {'分析结果': '经营分析，包括以下指标：[退租客户数(个), 签约客户数(个), 合同新签数(个), 空置房源数(个), 设备维修数(个), 出租率(%), 逾期合同(个), 总耗水量(L), 待租面积(m²), 收益（收入）(元), 合同到期数(个), 总耗电量(kW·h), 房源出租均价(元), 在租面积(m²), 招商房源数(个), 逾期租客欠款(元), 安防事件数(个), 租金收缴率(%), 设备告警数(个)]'}
+2024-10-29 14:06:09,441 INFO 识别出的意图: 经营分析，包括以下指标：[退租客户数(个), 签约客户数(个), 合同新签数(个), 空置房源数(个), 设备维修数(个), 出租率(%), 逾期合同(个), 总耗水量(L), 待租面积(m²), 收益（收入）(元), 合同到期数(个), 总耗电量(kW·h), 房源出租均价(元), 在租面积(m²), 招商房源数(个), 逾期租客欠款(元), 安防事件数(个), 租金收缴率(%), 设备告警数(个)]
+2024-10-29 14:06:09,441 DEBUG 对应的问题场景: 未知场景
+2024-10-29 14:06:09,441 DEBUG 找到工具: <tool.3d_view.BuildingView object at 0x7ea12b106170> 对应的意图: 建筑结构三维可视化查询
+2024-10-29 14:06:09,441 WARNING 未找到对应的工具: ai.assistant.building.visualInfo
+2024-10-29 14:06:09,441 DEBUG 找到工具: <tool.operationAnalysis.OperationAnalysis object at 0x7e9f40794400> 对应的意图: 经营分析，包括以下指标：[退租客户数(个), 签约客户数(个), 合同新签数(个), 空置房源数(个), 设备维修数(个), 出租率(%), 逾期合同(个), 总耗水量(L), 待租面积(m²), 收益（收入）(元), 合同到期数(个), 总耗电量(kW·h), 房源出租均价(元), 在租面积(m²), 招商房源数(个), 逾期租客欠款(元), 安防事件数(个), 租金收缴率(%), 设备告警数(个)]
+2024-10-29 14:06:09,441 DEBUG 意图匹配，执行工具: <tool.operationAnalysis.OperationAnalysis object at 0x7e9f40794400>
+2024-10-29 14:06:09,441 DEBUG 运行 OperationAnalysis 工具，用户ID: 1, 会话ID: 688
+2024-10-29 14:06:09,441 DEBUG 封装的实体类: ChatRequest(user_id=1, session_id=688, message_id=2730, project_id=3, ruler_list=['ai.assistant.operationAssistant', 'ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.knowledgeLibrary', None, 'ai.assistant.chitchat'], is_stream=False, user_query='给我今天的经营情况分析', token='e02ce9b3235b4ec38c5624a5e905f561')
+2024-10-29 14:06:09,441 DEBUG 请求头: {'Content-Type': 'application/json', 'Authorization': 'e02ce9b3235b4ec38c5624a5e905f561'}
+2024-10-29 14:06:09,446 DEBUG Using selector: EpollSelector
+2024-10-29 14:06:09,448 DEBUG 进入 args_completion 函数
+2024-10-29 14:06:09,448 DEBUG 组合的 user_inputs: ['给我今天的经营情况分析']
+2024-10-29 14:06:09,449 DEBUG 发送给工具的 prompt: 以下是所需参数：参数名: 日期, 中文描述: 需要查询经营情况的时间范围，可以是具体的日期、月份或其他时间描述; 参数名: 查询指标, 中文描述: 和物业相关的经营指标
+请根据历史用户对话和当前用户对话 ['给我今天的经营情况分析'] 提取相应的参数，包括“日期”和“查询指标”。
+对于“日期”参数，当前日期为 2024-10-29，请将提取到的时间转换为标准格式：
+- 如果用户提到具体的日期，请转换为“yyyy-MM-dd”格式。
+- 如果用户提到某个月份（如“上个月”或“6月”），请转换为“yyyy-MM”格式。
+- 如果用户提到某一年（如“去年”或“2023年”），请转换为“yyyy”格式。
+示例：
+- “上个月” → 2024-09
+- “昨天” → 2024-10-28
+- “去年” → 2023
+对于“查询指标”参数，请提取用户提到的在预定义列表中的经营指标。
+如果无法提取出有效的参数，请返回 None。
+注意：如果历史记录中的参数与当前用户对话不一致，务必优先考虑当前用户对话中的内容。
+2024-10-29 14:06:09,449 DEBUG Using selector: EpollSelector
+2024-10-29 14:06:09,450 DEBUG load_ssl_context verify=True cert=None trust_env=True http2=False
+2024-10-29 14:06:09,451 DEBUG load_verify_locations cafile='/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/certifi/cacert.pem'
+2024-10-29 14:06:09,482 DEBUG Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'json_data': {'messages': [{'role': 'user', 'content': '# [INPUT]:\n- 给我今天的经营情况分析\n\n\n# [INSTRUCTION]:\n以下是所需参数：参数名: 日期, 中文描述: 需要查询经营情况的时间范围，可以是具体的日期、月份或其他时间描述; 参数名: 查询指标, 中文描述: 和物业相关的经营指标\n请根据历史用户对话和当前用户对话 [\'给我今天的经营情况分析\'] 提取相应的参数，包括“日期”和“查询指标”。\n对于“日期”参数，当前日期为 2024-10-29，请将提取到的时间转换为标准格式：\n- 如果用户提到具体的日期，请转换为“yyyy-MM-dd”格式。\n- 如果用户提到某个月份（如“上个月”或“6月”），请转换为“yyyy-MM”格式。\n- 如果用户提到某一年（如“去年”或“2023年”），请转换为“yyyy”格式。\n示例：\n- “上个月” → 2024-09\n- “昨天” → 2024-10-28\n- “去年” → 2023\n对于“查询指标”参数，请提取用户提到的在预定义列表中的经营指标。\n如果无法提取出有效的参数，请返回 None。\n注意：如果历史记录中的参数与当前用户对话不一致，务必优先考虑当前用户对话中的内容。\n\n# [OUTPUT REQUIREMENT]:\n## TYPE:\nJSON String can be parsed\n## FORMAT:\n{\n\t"日期": \n\t"查询指标": \n}\n\n\n[OUTPUT]:\n'}], 'model': 'Qwen2-72B-Instruct-GPTQ-Int8', 'stream': True}}
+2024-10-29 14:06:09,482 DEBUG connect_tcp.started host='192.168.2.105' port=8888 local_address=None timeout=5.0 socket_options=None
+2024-10-29 14:06:09,483 DEBUG connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7e9f3c1b0b50>
+2024-10-29 14:06:09,483 DEBUG send_request_headers.started request=<Request [b'POST']>
+2024-10-29 14:06:09,484 DEBUG send_request_headers.complete
+2024-10-29 14:06:09,484 DEBUG send_request_body.started request=<Request [b'POST']>
+2024-10-29 14:06:09,484 DEBUG send_request_body.complete
+2024-10-29 14:06:09,484 DEBUG receive_response_headers.started request=<Request [b'POST']>
+2024-10-29 14:06:09,542 DEBUG receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Tue, 29 Oct 2024 06:06:08 GMT'), (b'server', b'uvicorn'), (b'content-type', b'text/event-stream; charset=utf-8'), (b'connection', b'close'), (b'transfer-encoding', b'chunked')])
+2024-10-29 14:06:09,542 INFO HTTP Request: POST http://192.168.2.105:8888/v1/chat/completions "HTTP/1.1 200 OK"
+2024-10-29 14:06:09,542 DEBUG HTTP Request: POST http://192.168.2.105:8888/v1/chat/completions "200 OK"
+2024-10-29 14:06:09,542 DEBUG receive_response_body.started request=<Request [b'POST']>
+2024-10-29 14:06:12,385 DEBUG receive_response_body.complete
+2024-10-29 14:06:12,385 DEBUG response_closed.started
+2024-10-29 14:06:12,386 DEBUG response_closed.complete
+2024-10-29 14:06:12,390 DEBUG 提取到的参数结构: <class 'dict'> - {'日期': '2024-10-29', '查询指标': '经营情况分析'}
+2024-10-29 14:06:12,390 DEBUG 提取到的参数: {'日期': '2024-10-29', '查询指标': '经营情况分析'}
+2024-10-29 14:06:12,390 DEBUG 处理后的日期参数: 2024-10-29
+2024-10-29 14:06:12,390 DEBUG 处理后的查询指标参数: 经营情况分析
+2024-10-29 14:06:12,390 DEBUG 进入 fetch_data 函数
+2024-10-29 14:06:12,390 DEBUG 发送请求到API: http://192.168.2.104/pms/api/v1/web/feiyan/pms/intelligenceAssistant/metricStatistic，请求体: {'entity': {'projectId': 3, 'statisticType': '1'}, 'beginDate': '2024-10-28', 'endDate': '2024-10-29'}
+2024-10-29 14:06:12,391 DEBUG Starting new HTTP connection (1): 192.168.2.104:80
+2024-10-29 14:06:12,522 DEBUG http://192.168.2.104:80 "POST /pms/api/v1/web/feiyan/pms/intelligenceAssistant/metricStatistic HTTP/1.1" 200 3591
+2024-10-29 14:06:12,522 DEBUG API响应: 200, 响应内容: {'code': 0, 'msg': '成功', 'data': {'退租客户数(个)': [{'time': '2024-10-28', 'value': 5}, {'time': '2024-10-29', 'value': 6}], '签约客户数(个)': [{'time': '2024-10-28', 'value': 8}, {'time': '2024-10-29', 'value': 3}], '合同新签数(个)': [{'time': '2024-10-28', 'value': 2}, {'time': '2024-10-29', 'value': 1}], '空置房源数(个)': [{'time': '2024-10-28', 'value': 4}, {'time': '2024-10-29', 'value': 8}], '设备维修数(个)': [{'time': '2024-10-28', 'value': 2}, {'time': '2024-10-29', 'value': 8}], '出租率(%)': [{'time': '2024-10-28', 'value': 77.26}, {'time': '2024-10-29', 'value': 83.14}], '逾期合同(个)': [{'time': '2024-10-28', 'value': 1}, {'time': '2024-10-29', 'value': 2}], '总耗水量(L)': [{'time': '2024-10-28', 'value': 186.52}, {'time': '2024-10-29', 'value': 121.54}], '待租面积(m²)': [{'time': '2024-10-28', 'value': 1792.29}, {'time': '2024-10-29', 'value': 1567.93}], '收益（收入）(元)': [{'time': '2024-10-28', 'value': 21864.04}, {'time': '2024-10-29', 'value': 27531.1}], '合同到期数(个)': [{'time': '2024-10-28', 'value': 2}, {'time': '2024-10-29', 'value': 2}], '总耗电量(kW·h)': [{'time': '2024-10-28', 'value': 1642.44}, {'time': '2024-10-29', 'value': 1747.47}], '房源出租均价(元)': [{'time': '2024-10-28', 'value': 15696.08}, {'time': '2024-10-29', 'value': 7420.81}], '在租面积(m²)': [{'time': '2024-10-28', 'value': 3364.43}, {'time': '2024-10-29', 'value': 3321.16}], '招商房源数(个)': [{'time': '2024-10-28', 'value': 1}, {'time': '2024-10-29', 'value': 4}], '逾期租客欠款(元)': [{'time': '2024-10-28', 'value': 11738.14}, {'time': '2024-10-29', 'value': 17767.73}], '安防事件数(个)': [{'time': '2024-10-28', 'value': 10}, {'time': '2024-10-29', 'value': 7}], '租金收缴率(%)': [{'time': '2024-10-28', 'value': 88.9}, {'time': '2024-10-29', 'value': 89.49}], 'prompt': '一、背景介绍\n1. 数据来源：数据来源于“飞檐智慧园区管理平台”，简要介绍两组数据的来源和采集时间范围及数据指标的含义。\n2. 分析目的：阐述本次分析的目的，例如对比两组数据的差异、找出关键影响因素等。\n二、分析方法\n1. 数据预处理：描述数据清洗、格式统一、缺失值处理等步骤。\n2. 对比分析：采用以下方法进行对比分析：\n  1. 描述性统计分析：计算每组数据的均值、中位数、标准差等指标，对比两组数据的整体情况。\n  2. 同期对比：将相同日期的数据指标进行对比，观察两组数据在各个时间点的差异。\n  3. 趋势分析：文字描述说明两组数据指标的变化趋势。\n  4. 相关性分析：计算两组数据指标之间的相关系数，判断它们之间的关联程度。\n三、分析结果\n1. 描述性统计结果：列出两组数据的描述性统计指标，并进行对比。\n2. 同期对比结果：以markdown表格形式展示同期数据对比结果，指出关键差异。\n3. 趋势分析结果：文字描述两组数据指标的变化趋势，并分析可能的原因。\n4. 相关性分析结果：阐述两组数据指标之间的相关性，探讨可能的因果关系。\n四、结论与建议\n1. 结论：总结分析过程中发现的主要规律和差异。\n2. 建议：根据分析结果，提出针对性的改进措施或优化建议。\n五、注意事项\n1. 确保数据准确性：在分析过程中，要关注数据的真实性和可靠性。\n2. 多角度分析：从多个角度对数据进行对比，以全面了解两组数据的特点。\n3. 结果解释：对分析结果进行合理解释，避免误导决策。', '设备告警数(个)': [{'time': '2024-10-28', 'value': 9}, {'time': '2024-10-29', 'value': 9}]}}
+2024-10-29 14:06:12,522 DEBUG API 返回的 data: {'退租客户数(个)': [{'time': '2024-10-28', 'value': 5}, {'time': '2024-10-29', 'value': 6}], '签约客户数(个)': [{'time': '2024-10-28', 'value': 8}, {'time': '2024-10-29', 'value': 3}], '合同新签数(个)': [{'time': '2024-10-28', 'value': 2}, {'time': '2024-10-29', 'value': 1}], '空置房源数(个)': [{'time': '2024-10-28', 'value': 4}, {'time': '2024-10-29', 'value': 8}], '设备维修数(个)': [{'time': '2024-10-28', 'value': 2}, {'time': '2024-10-29', 'value': 8}], '出租率(%)': [{'time': '2024-10-28', 'value': 77.26}, {'time': '2024-10-29', 'value': 83.14}], '逾期合同(个)': [{'time': '2024-10-28', 'value': 1}, {'time': '2024-10-29', 'value': 2}], '总耗水量(L)': [{'time': '2024-10-28', 'value': 186.52}, {'time': '2024-10-29', 'value': 121.54}], '待租面积(m²)': [{'time': '2024-10-28', 'value': 1792.29}, {'time': '2024-10-29', 'value': 1567.93}], '收益（收入）(元)': [{'time': '2024-10-28', 'value': 21864.04}, {'time': '2024-10-29', 'value': 27531.1}], '合同到期数(个)': [{'time': '2024-10-28', 'value': 2}, {'time': '2024-10-29', 'value': 2}], '总耗电量(kW·h)': [{'time': '2024-10-28', 'value': 1642.44}, {'time': '2024-10-29', 'value': 1747.47}], '房源出租均价(元)': [{'time': '2024-10-28', 'value': 15696.08}, {'time': '2024-10-29', 'value': 7420.81}], '在租面积(m²)': [{'time': '2024-10-28', 'value': 3364.43}, {'time': '2024-10-29', 'value': 3321.16}], '招商房源数(个)': [{'time': '2024-10-28', 'value': 1}, {'time': '2024-10-29', 'value': 4}], '逾期租客欠款(元)': [{'time': '2024-10-28', 'value': 11738.14}, {'time': '2024-10-29', 'value': 17767.73}], '安防事件数(个)': [{'time': '2024-10-28', 'value': 10}, {'time': '2024-10-29', 'value': 7}], '租金收缴率(%)': [{'time': '2024-10-28', 'value': 88.9}, {'time': '2024-10-29', 'value': 89.49}], 'prompt': '一、背景介绍\n1. 数据来源：数据来源于“飞檐智慧园区管理平台”，简要介绍两组数据的来源和采集时间范围及数据指标的含义。\n2. 分析目的：阐述本次分析的目的，例如对比两组数据的差异、找出关键影响因素等。\n二、分析方法\n1. 数据预处理：描述数据清洗、格式统一、缺失值处理等步骤。\n2. 对比分析：采用以下方法进行对比分析：\n  1. 描述性统计分析：计算每组数据的均值、中位数、标准差等指标，对比两组数据的整体情况。\n  2. 同期对比：将相同日期的数据指标进行对比，观察两组数据在各个时间点的差异。\n  3. 趋势分析：文字描述说明两组数据指标的变化趋势。\n  4. 相关性分析：计算两组数据指标之间的相关系数，判断它们之间的关联程度。\n三、分析结果\n1. 描述性统计结果：列出两组数据的描述性统计指标，并进行对比。\n2. 同期对比结果：以markdown表格形式展示同期数据对比结果，指出关键差异。\n3. 趋势分析结果：文字描述两组数据指标的变化趋势，并分析可能的原因。\n4. 相关性分析结果：阐述两组数据指标之间的相关性，探讨可能的因果关系。\n四、结论与建议\n1. 结论：总结分析过程中发现的主要规律和差异。\n2. 建议：根据分析结果，提出针对性的改进措施或优化建议。\n五、注意事项\n1. 确保数据准确性：在分析过程中，要关注数据的真实性和可靠性。\n2. 多角度分析：从多个角度对数据进行对比，以全面了解两组数据的特点。\n3. 结果解释：对分析结果进行合理解释，避免误导决策。', '设备告警数(个)': [{'time': '2024-10-28', 'value': 9}, {'time': '2024-10-29', 'value': 9}]}
+2024-10-29 14:06:12,522 DEBUG API 返回的 options: ['退租客户数(个)', '签约客户数(个)', '合同新签数(个)', '空置房源数(个)', '设备维修数(个)', '出租率(%)', '逾期合同(个)', '总耗水量(L)', '待租面积(m²)', '收益（收入）(元)', '合同到期数(个)', '总耗电量(kW·h)', '房源出租均价(元)', '在租面积(m²)', '招商房源数(个)', '逾期租客欠款(元)', '安防事件数(个)', '租金收缴率(%)', '设备告警数(个)']
+2024-10-29 14:06:12,523 DEBUG 进入 get_arguments 函数
+2024-10-29 14:06:12,523 DEBUG 查询指标参数: 经营情况分析
+2024-10-29 14:06:12,523 DEBUG 发送给工具的 prompt: 
+                    请检查[INPUT]中的指标是否存在于以下选项列表中：['退租客户数(个)', '签约客户数(个)', '合同新签数(个)', '空置房源数(个)', '设备维修数(个)', '出租率(%)', '逾期合同(个)', '总耗水量(L)', '待租面积(m²)', '收益（收入）(元)', '合同到期数(个)', '总耗电量(kW·h)', '房源出租均价(元)', '在租面积(m²)', '招商房源数(个)', '逾期租客欠款(元)', '安防事件数(个)', '租金收缴率(%)', '设备告警数(个)']。
+                    - 如果所有指标都存在，请严格按照选项列表中的指标名称返回匹配的指标，并以数组形式返回。
+                    - 如果[INPUT]为空或有任何不匹配的指标，请返回 "No"。
+
+                    输出要求：
+                    1. 所有指标匹配时：
+                    - 返回options列表内容构成的数组，例如：
+                        ["指标1", "指标2", "指标3"]或["指标1"]
+                    2. 存在不匹配的指标时：
+                    - 返回字符串 `"No"`。
+2024-10-29 14:06:12,523 DEBUG Using selector: EpollSelector
+2024-10-29 14:06:12,524 DEBUG load_ssl_context verify=True cert=None trust_env=True http2=False
+2024-10-29 14:06:12,525 DEBUG load_verify_locations cafile='/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/certifi/cacert.pem'
+2024-10-29 14:06:12,563 DEBUG Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'json_data': {'messages': [{'role': 'user', 'content': '# [INPUT]:\n经营情况分析\n\n# [INSTRUCTION]:\n\n                    请检查[INPUT]中的指标是否存在于以下选项列表中：[\'退租客户数(个)\', \'签约客户数(个)\', \'合同新签数(个)\', \'空置房源数(个)\', \'设备维修数(个)\', \'出租率(%)\', \'逾期合同(个)\', \'总耗水量(L)\', \'待租面积(m²)\', \'收益（收入）(元)\', \'合同到期数(个)\', \'总耗电量(kW·h)\', \'房源出租均价(元)\', \'在租面积(m²)\', \'招商房源数(个)\', \'逾期租客欠款(元)\', \'安防事件数(个)\', \'租金收缴率(%)\', \'设备告警数(个)\']。\n                    - 如果所有指标都存在，请严格按照选项列表中的指标名称返回匹配的指标，并以数组形式返回。\n                    - 如果[INPUT]为空或有任何不匹配的指标，请返回 "No"。\n\n                    输出要求：\n                    1. 所有指标匹配时：\n                    - 返回options列表内容构成的数组，例如：\n                        ["指标1", "指标2", "指标3"]或["指标1"]\n                    2. 存在不匹配的指标时：\n                    - 返回字符串 `"No"`。\n\n# [OUTPUT REQUIREMENT]:\n## TYPE:\nJSON String can be parsed\n## FORMAT:\n{\n\t"分析结果": \n}\n\n\n[OUTPUT]:\n'}], 'model': 'Qwen2-72B-Instruct-GPTQ-Int8', 'stream': True}}
+2024-10-29 14:06:12,564 DEBUG connect_tcp.started host='192.168.2.105' port=8888 local_address=None timeout=5.0 socket_options=None
+2024-10-29 14:06:12,565 DEBUG connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7e9f3c1b0df0>
+2024-10-29 14:06:12,565 DEBUG send_request_headers.started request=<Request [b'POST']>
+2024-10-29 14:06:12,565 DEBUG send_request_headers.complete
+2024-10-29 14:06:12,565 DEBUG send_request_body.started request=<Request [b'POST']>
+2024-10-29 14:06:12,565 DEBUG send_request_body.complete
+2024-10-29 14:06:12,565 DEBUG receive_response_headers.started request=<Request [b'POST']>
+2024-10-29 14:06:12,637 DEBUG receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Tue, 29 Oct 2024 06:06:12 GMT'), (b'server', b'uvicorn'), (b'content-type', b'text/event-stream; charset=utf-8'), (b'connection', b'close'), (b'transfer-encoding', b'chunked')])
+2024-10-29 14:06:12,637 INFO HTTP Request: POST http://192.168.2.105:8888/v1/chat/completions "HTTP/1.1 200 OK"
+2024-10-29 14:06:12,637 DEBUG HTTP Request: POST http://192.168.2.105:8888/v1/chat/completions "200 OK"
+2024-10-29 14:06:12,637 DEBUG receive_response_body.started request=<Request [b'POST']>
+2024-10-29 14:06:13,233 DEBUG receive_response_body.complete
+2024-10-29 14:06:13,233 DEBUG response_closed.started
+2024-10-29 14:06:13,234 DEBUG response_closed.complete
+2024-10-29 14:06:13,235 DEBUG load_ssl_context verify=True cert=None trust_env=True http2=False
+2024-10-29 14:06:13,238 DEBUG load_verify_locations cafile='/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/certifi/cacert.pem'
+2024-10-29 14:06:13,269 DEBUG Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'json_data': {'messages': [{'role': 'user', 'content': '# [INPUT]:\ninput: 经营情况分析\nexpect JSON String format:\n  分析结果: \'\'\nerror JSON String: \'"No"\'\nerror info:\n- Empty strings are not legal JSON5\n\n\n# [OUTPUT REQUIERMENT]:\nFIXED {error JSON String} JSON STRING ONLY WITHOUT EXPLANATION that can be parsed by Python\n\n[OUTPUT]:\n'}], 'model': 'Qwen2-72B-Instruct-GPTQ-Int8', 'stream': True}}
+2024-10-29 14:06:13,270 DEBUG connect_tcp.started host='192.168.2.105' port=8888 local_address=None timeout=5.0 socket_options=None
+2024-10-29 14:06:13,271 DEBUG connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7e9f3c117310>
+2024-10-29 14:06:13,271 DEBUG send_request_headers.started request=<Request [b'POST']>
+2024-10-29 14:06:13,271 DEBUG send_request_headers.complete
+2024-10-29 14:06:13,272 DEBUG send_request_body.started request=<Request [b'POST']>
+2024-10-29 14:06:13,272 DEBUG send_request_body.complete
+2024-10-29 14:06:13,272 DEBUG receive_response_headers.started request=<Request [b'POST']>
+2024-10-29 14:06:13,360 DEBUG receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Tue, 29 Oct 2024 06:06:12 GMT'), (b'server', b'uvicorn'), (b'content-type', b'text/event-stream; charset=utf-8'), (b'connection', b'close'), (b'transfer-encoding', b'chunked')])
+2024-10-29 14:06:13,360 INFO HTTP Request: POST http://192.168.2.105:8888/v1/chat/completions "HTTP/1.1 200 OK"
+2024-10-29 14:06:13,360 DEBUG HTTP Request: POST http://192.168.2.105:8888/v1/chat/completions "200 OK"
+2024-10-29 14:06:13,361 DEBUG receive_response_body.started request=<Request [b'POST']>
+2024-10-29 14:06:14,196 DEBUG receive_response_body.complete
+2024-10-29 14:06:14,196 DEBUG response_closed.started
+2024-10-29 14:06:14,197 DEBUG response_closed.complete
+2024-10-29 14:06:14,201 DEBUG 参数检测结果: None
+2024-10-29 14:06:14,201 ERROR Node Execution Exception-'get_arguments'(e9163d34-e611-4329-9113-6b3d01796a36):
+ 'NoneType' object has no attribute 'get'
+2024-10-29 14:06:14,202 ERROR 工具执行出错: 'NoneType' object has no attribute 'get'
+2024-10-29 14:06:14,202 INFO 由于工具执行失败，意图 '经营分析，包括以下指标：[退租客户数(个), 签约客户数(个), 合同新签数(个), 空置房源数(个), 设备维修数(个), 出租率(%), 逾期合同(个), 总耗水量(L), 待租面积(m²), 收益（收入）(元), 合同到期数(个), 总耗电量(kW·h), 房源出租均价(元), 在租面积(m²), 招商房源数(个), 逾期租客欠款(元), 安防事件数(个), 租金收缴率(%), 设备告警数(个)]' 将被移除并重新识别
+2024-10-29 14:06:14,202 DEBUG 接收到的工具代码列表: ['ai.assistant.operationAssistant', 'ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.knowledgeLibrary', None, 'ai.assistant.chitchat']
+2024-10-29 14:06:14,202 DEBUG 有效的工具代码: ['ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.chitchat']
+2024-10-29 14:06:14,203 WARNING 检测到非法的工具代码，将被忽略: {'ai.assistant.knowledgeLibrary', 'ai.assistant.operationAssistant', None}
+2024-10-29 14:06:14,203 DEBUG TOOLS 中的工具代码: ['ai.assistant.deviceControl', 'ai.assistant.building.visualInfo', 'ai.assistant.chitchat', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceAnalysis', 'ai.assistant.operationState']
+2024-10-29 14:06:14,203 DEBUG 工具 ai.assistant.building.visualInfo 的意图: 建筑结构三维可视化查询
+2024-10-29 14:06:14,203 DEBUG 工具 ai.assistant.operationState 的意图: 经营分析，包括以下指标：[退租客户数(个), 签约客户数(个), 合同新签数(个), 空置房源数(个), 设备维修数(个), 出租率(%), 逾期合同(个), 总耗水量(L), 待租面积(m²), 收益（收入）(元), 合同到期数(个), 总耗电量(kW·h), 房源出租均价(元), 在租面积(m²), 招商房源数(个), 逾期租客欠款(元), 安防事件数(个), 租金收缴率(%), 设备告警数(个)]
+2024-10-29 14:06:14,203 DEBUG 工具 ai.assistant.deviceAnalysis 的意图: 查询设备状态
+2024-10-29 14:06:14,203 DEBUG 工具 ai.assistant.knowledgeRetrieval 的意图: 获取外部知识
+2024-10-29 14:06:14,203 DEBUG 工具 ai.assistant.deviceControl 的意图: 设备控制
+2024-10-29 14:06:14,203 DEBUG 工具 ai.assistant.chitchat 的意图: 处理智能物业之外的内容，包括娱乐、社会、个人兴趣以及请求不当内容等问题
+2024-10-29 14:06:14,204 DEBUG 过滤后的意图: ['建筑结构三维可视化查询', '查询设备状态', '获取外部知识', '设备控制', '处理智能物业之外的内容，包括娱乐、社会、个人兴趣以及请求不当内容等问题']
+2024-10-29 14:06:14,204 DEBUG 提取到的工具代码: ['ai.assistant.building.visualInfo', 'ai.assistant.operationState', 'ai.assistant.deviceAnalysis', 'ai.assistant.knowledgeRetrieval', 'ai.assistant.deviceControl', 'ai.assistant.chitchat'] 和意图: ['建筑结构三维可视化查询', '查询设备状态', '获取外部知识', '设备控制', '处理智能物业之外的内容，包括娱乐、社会、个人兴趣以及请求不当内容等问题']
+2024-10-29 14:06:14,204 DEBUG 开始执行意图分析
+2024-10-29 14:06:14,204 DEBUG Using selector: EpollSelector
+2024-10-29 14:06:14,207 DEBUG load_ssl_context verify=True cert=None trust_env=True http2=False
+2024-10-29 14:06:14,207 DEBUG load_verify_locations cafile='/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/certifi/cacert.pem'
+2024-10-29 14:06:14,238 DEBUG Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'json_data': {'messages': [{'role': 'system', 'content': '[ROLE SETTINGS]\nDESC: 意图识别专家\n\n'}, {'role': 'user', 'content': '# [INPUT]:\n历史对话信息：\n当前用户输入: 给我今天的经营情况分析\n\n# [INSTRUCTION]:\n\n    请严格按照以下步骤操作：\n    1. 根据[INPUT]信息判断当前用户输入的意图\n    2. 不要输出其他任何额外信息或解释。\n    3. 请以"当前用户输入"作为主要判断依据，"历史对话信息"作为辅助判断依据。\n    \n\n# [OUTPUT REQUIREMENT]:\n## TYPE:\nJSON String can be parsed\n## FORMAT:\n{\n\t"意图为": \n}\n\n\n[OUTPUT]:\n'}], 'model': 'Qwen2-72B-Instruct-GPTQ-Int8', 'stream': True}}
+2024-10-29 14:06:14,239 DEBUG connect_tcp.started host='192.168.2.105' port=8888 local_address=None timeout=5.0 socket_options=None
+2024-10-29 14:06:14,239 DEBUG connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7e9f3cb85ea0>
+2024-10-29 14:06:14,240 DEBUG send_request_headers.started request=<Request [b'POST']>
+2024-10-29 14:06:14,240 DEBUG send_request_headers.complete
+2024-10-29 14:06:14,240 DEBUG send_request_body.started request=<Request [b'POST']>
+2024-10-29 14:06:14,240 DEBUG send_request_body.complete
+2024-10-29 14:06:14,240 DEBUG receive_response_headers.started request=<Request [b'POST']>
+2024-10-29 14:06:14,329 DEBUG receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Tue, 29 Oct 2024 06:06:13 GMT'), (b'server', b'uvicorn'), (b'content-type', b'text/event-stream; charset=utf-8'), (b'connection', b'close'), (b'transfer-encoding', b'chunked')])
+2024-10-29 14:06:14,329 INFO HTTP Request: POST http://192.168.2.105:8888/v1/chat/completions "HTTP/1.1 200 OK"
+2024-10-29 14:06:14,329 DEBUG HTTP Request: POST http://192.168.2.105:8888/v1/chat/completions "200 OK"
+2024-10-29 14:06:14,329 DEBUG receive_response_body.started request=<Request [b'POST']>
+2024-10-29 14:06:15,409 DEBUG receive_response_body.complete
+2024-10-29 14:06:15,410 DEBUG response_closed.started
+2024-10-29 14:06:15,410 DEBUG response_closed.complete
+2024-10-29 14:06:15,413 DEBUG 意图分析结果: {'意图为': '请求经营情况分析'}
+2024-10-29 14:06:15,413 DEBUG 意图分析结果: 请求经营情况分析
+2024-10-29 14:06:15,413 DEBUG 生成的指令: 
+        请检查[INPUT]中的意图是否接近以下选项列表中的一项：['建筑结构三维可视化查询', '查询设备状态', '获取外部知识', '设备控制', '处理智能物业之外的内容，包括娱乐、社会、个人兴趣以及请求不当内容等问题']。
+            - 如果存在相符合的意图，请严格按照选项列表中的意图名称返回匹配的指标。
+            - 如果[INPUT]为空或不存在能匹配的指标，请返回 "No"。
+
+            输出要求：
+            1. 存在匹配的意图时：
+            - 返回intentions列表中所匹配的意图，例如：
+                "意图1"
+            2. 存在不匹配的意图时：
+            - 返回字符串 `"No"`。
+            
+2024-10-29 14:06:15,413 DEBUG 开始执行意图矫正
+2024-10-29 14:06:15,414 DEBUG Using selector: EpollSelector
+2024-10-29 14:06:15,416 DEBUG load_ssl_context verify=True cert=None trust_env=True http2=False
+2024-10-29 14:06:15,417 DEBUG load_verify_locations cafile='/home/shanghaiyuan/anaconda3/envs/midApi/lib/python3.10/site-packages/certifi/cacert.pem'
+2024-10-29 14:06:15,448 DEBUG Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'json_data': {'messages': [{'role': 'system', 'content': '[ROLE SETTINGS]\nDESC: 意图判别专家\n\n'}, {'role': 'user', 'content': '# [INPUT]:\n请求经营情况分析\n\n# [INSTRUCTION]:\n\n        请检查[INPUT]中的意图是否接近以下选项列表中的一项：[\'建筑结构三维可视化查询\', \'查询设备状态\', \'获取外部知识\', \'设备控制\', \'处理智能物业之外的内容，包括娱乐、社会、个人兴趣以及请求不当内容等问题\']。\n            - 如果存在相符合的意图，请严格按照选项列表中的意图名称返回匹配的指标。\n            - 如果[INPUT]为空或不存在能匹配的指标，请返回 "No"。\n\n            输出要求：\n            1. 存在匹配的意图时：\n            - 返回intentions列表中所匹配的意图，例如：\n                "意图1"\n            2. 存在不匹配的意图时：\n            - 返回字符串 `"No"`。\n            \n\n# [OUTPUT REQUIREMENT]:\n## TYPE:\nJSON String can be parsed\n## FORMAT:\n{\n\t"分析结果": \n}\n\n\n[OUTPUT]:\n'}], 'model': 'Qwen2-72B-Instruct-GPTQ-Int8', 'stream': True}}
+2024-10-29 14:06:15,449 DEBUG connect_tcp.started host='192.168.2.105' port=8888 local_address=None timeout=5.0 socket_options=None
+2024-10-29 14:06:15,450 DEBUG connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7e9f3c1171f0>
+2024-10-29 14:06:15,450 DEBUG send_request_headers.started request=<Request [b'POST']>
+2024-10-29 14:06:15,451 DEBUG send_request_headers.complete
+2024-10-29 14:06:15,451 DEBUG send_request_body.started request=<Request [b'POST']>
+2024-10-29 14:06:15,451 DEBUG send_request_body.complete
+2024-10-29 14:06:15,451 DEBUG receive_response_headers.started request=<Request [b'POST']>
+2024-10-29 14:06:15,539 DEBUG receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'date', b'Tue, 29 Oct 2024 06:06:14 GMT'), (b'server', b'uvicorn'), (b'content-type', b'text/event-stream; charset=utf-8'), (b'connection', b'close'), (b'transfer-encoding', b'chunked')])
+2024-10-29 14:06:15,540 INFO HTTP Request: POST http://192.168.2.105:8888/v1/chat/completions "HTTP/1.1 200 OK"
+2024-10-29 14:06:15,540 DEBUG HTTP Request: POST http://192.168.2.105:8888/v1/chat/completions "200 OK"
+2024-10-29 14:06:15,540 DEBUG receive_response_body.started request=<Request [b'POST']>
+2024-10-29 14:06:16,689 DEBUG receive_response_body.complete
+2024-10-29 14:06:16,690 DEBUG response_closed.started
+2024-10-29 14:06:16,690 DEBUG response_closed.complete
+2024-10-29 14:06:16,691 DEBUG 意图分析结果: {'分析结果': 'No'}
+2024-10-29 14:06:16,691 DEBUG 意图识别结果: {'分析结果': 'No'}
+2024-10-29 14:06:16,691 ERROR 不存在匹配的权限
+2024-10-29 14:06:16,692 INFO 192.168.2.102 - - [29/Oct/2024 14:06:16] "POST /chat HTTP/1.1" 200 -
+2024-10-29 18:37:29,372 INFO  * Detected change in '/home/shanghaiyuan/IOAAgent/config/config.py', reloading
